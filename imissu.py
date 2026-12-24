@@ -129,7 +129,7 @@ if __name__ == "__main__":
         from pathlib import Path
         local = Path(__file__).resolve().with_name("video.mp4")
         args.video = args.video or str(
-            local if local.is_file() else local.with_name("imissu-video.mp4")
+            local if local.is_file() else local.with_name("video.mp4")
         )
         play(args)
     except KeyboardInterrupt:
